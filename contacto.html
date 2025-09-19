@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Restaurante Lúmina</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #1c1c1c;
+      color: white;
+    }
+
+    header {
+      background: #111;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .contenedor {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      border-bottom: 2px solid #dd2476;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .formulario {
+      flex: 1;
+      min-width: 300px;
+      background: #2c2c2c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    input:focus, textarea:focus {
+      border: 2px solid #ff512f;
+    }
+
+    button {
+      padding: 12px;
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      opacity: 0.9;
+      transform: scale(1.02);
+    }
+
+    .info {
+      flex: 1;
+      min-width: 280px;
+      background: #2c2c2c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .info p {
+      margin: 10px 0;
+      color: #ccc;
+    }
+
+    iframe {
+      width: 100%;
+      height: 250px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      background: #111;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Restaurante Lúmina</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="galeria.html">Galería</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- Formulario -->
+    <div class="formulario">
+      <h2>Contáctanos</h2>
+      <form action="#" method="post">
+        <input type="text" name="nombre" placeholder="Tu nombre *" required>
+        <input type="email" name="correo" placeholder="Tu correo *" required>
+        <input type="tel" name="telefono" placeholder="Tu teléfono">
+        <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje *" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <!-- Información -->
+    <div class="info">
+      <h2>Información</h2>
+      <p>📍 Dirección: mosquera cundinamarca</p>
+      <p>📞 Teléfono: +573227336328</p>
+      <p>📧 Correo: katerinaguilar12345@gmail.com</p>
+      <p>🕒 Horario: Lunes a viernes- 12:00 pm a 11:00 pm</p>
+      
+      <!-- Mapa de Google -->
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.0881371646!2d-99.16766448509192!3d19.432607986886615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f92a3b6d1dbb%3A0xddd2fbd7a7cdaef0!2sCDMX!5e0!3m2!1ses!2smx!4v1679337865281!5m2!1ses!2smx" 
+        allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Restaurante Lúmina - Todos los derechos reservados
+  </footer>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Lúmina</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #228ab3;
+      color: rgb(246, 238, 248);
+    }
+
+    header {
+      background: #ee3a3a;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Hero con tu imagen del bar */
+    .hero {
+      position: relative;
+      background: url("bar.jpg") no-repeat center center/cover;
+      height: 450px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5); /* Oscurece para contraste */
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin: 0;
+    }
+
+    .hero p {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .hero button {
+      margin-top: 15px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      background: linear-gradient(to right, #ff512f, #dd2476);
+      color: white;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      opacity: 0.9;
+    }
+
+    /* Especialidades */
+    .especialidades {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .especialidades h2 {
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #2c2c2c;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px;
+      font-size: 18px;
+    }
+
+    .card p {
+      margin: 0 15px 15px;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      background: #111;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Restaurante Lúmina</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="galeria.html">Galería</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Presentación con tu imagen -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Bienvenidos a Restaurante Lúmina</h2>
+      <p>Donde la tradición se encuentra con la modernidad en cada plato.</p>
+      <button onclick="window.location.href='menu.html'">Ver Menú</button>
+    </div>
+  </section>
+
+  <!-- Sección de especialidades -->
+  <section class="especialidades">
+    <h2>Nuestras Especialidades</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="imagenes/imagen.png" alt="Risotto Mediterráneo">
+        <h3>Risotto Mediterráneo</h3>
+        <p>Arroz cremoso con tomates secos, aceite de oliva y hierbas frescas.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/filete.png" alt="Filete a la Brasa">
+        <h3>Filete a la Brasa</h3>
+        <p>Corte jugoso de res, sellado al carbón y acompañado de verduras de estación.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Desayuno Deluxe">
+        <h3>Desayuno Deluxe</h3>
+        <p>Huevos al gusto, bacon crujiente, tostadas artesanales y salsas caseras.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Restaurante Lúmina - Todos los derechos reservados
+  </footer>
+</body>
+</html>
